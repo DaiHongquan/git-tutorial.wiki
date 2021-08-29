@@ -12,3 +12,10 @@ Welcome to the git-tutorial wiki!
 本文件地址：https://github.com/DaiHongquan/git-tutorial/wiki/Home/_edit
 
 ~~勉佬=勉小赤佬~~
+
+```
+function sum(a,b) {
+	return a + b;
+}
+
+```
