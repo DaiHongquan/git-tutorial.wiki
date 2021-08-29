@@ -5,9 +5,9 @@ Welcome to the git-tutorial wiki!
 - [ ] a
 - [X] b
 
-a | b | c
+勉 | 麻 | 批
 ----|-----|----
-a | b | c
+勉 | 赤 | 佬
 
 本文件地址：https://github.com/DaiHongquan/git-tutorial/wiki/Home/_edit
 
