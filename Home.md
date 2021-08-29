@@ -3,8 +3,8 @@ Welcome to the git-tutorial wiki!
 :grinning:
 
 - [] 代彦祖腹肌有几块？
-- [ ] 6块
-- [X] b块
+- [ ] 六块
+- [X] 八块
 
 勉 | 麻 | 批
 ----|-----|----
