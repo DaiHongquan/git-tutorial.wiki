@@ -10,6 +10,7 @@ Welcome to the git-tutorial wiki!
 勉 | 赤 | 佬
 
 本文件地址：https://github.com/DaiHongquan/git-tutorial/wiki/Home/_edit
+
 一摸鸡表情地址：https://link.zhihu.com/?target=http%3A//emoji-cheat-sheet.com/
 
 ~~勉佬=勉小赤佬~~
