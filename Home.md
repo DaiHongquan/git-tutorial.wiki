@@ -2,7 +2,7 @@ Welcome to the git-tutorial wiki!
 
 :grinning:
 
-- [] a
+- [ ] a
 - [X] b
 
 a | b | c
