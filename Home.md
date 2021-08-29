@@ -6,5 +6,5 @@ Welcome to the git-tutorial wiki!
 - [X] b
 
 a | b | c
--|-|-
+--|--|--
 a | b | c
