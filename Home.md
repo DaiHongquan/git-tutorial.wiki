@@ -6,7 +6,7 @@ Welcome to the git-tutorial wiki!
 - [X] b
 
 a | b | c
---|--|--
+----|-----|----
 a | b | c
 
 本文件地址：https://github.com/DaiHongquan/git-tutorial/wiki/Home/_edit
